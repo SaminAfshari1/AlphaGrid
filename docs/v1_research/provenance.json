@@ -1,0 +1,52 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "assets": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "BNB",
+    "XRP",
+    "ADA",
+    "LINK",
+    "AVAX",
+    "DOT",
+    "DOGE"
+  ],
+  "source_sha256": {
+    "BTC": "ffa8abe40e9095137d100fcdc01118321995c7d0698742769d8a0447eca53f3a",
+    "ETH": "3a8117a19a4276b5393c31106490845c265b2706b1c16f394263b6d80779ef25",
+    "SOL": "27888329cf18cfd73957ac0f36c7657d52abead3c2ee028d4724634db42086b0",
+    "BNB": "91f1adac1b0dd627f797bfefa65f6cc2d95bcc0c0cb303e4ec4aafc1e2183101",
+    "XRP": "35e33564b04ac9eb41a7d0be1a21c2b9f077988cc8ebbeec0fc834012e991cb6",
+    "ADA": "ad99fd7106edc20d695e7a0a783b522ee7a4514b84e028c2808da2774e942d0a",
+    "LINK": "88c83a5c80b60a4d39a4825074cb55b6f81daa22079b42fb3abb1d0c872b6f50",
+    "AVAX": "146d9cd58885629369c1ff4bfc25a156fd570fd5f18f70fc8c2381ce6a4597ce",
+    "DOT": "078cb9b92202ed0f13fed5cc6e293ee932a041a5f2b693da1bc471209568e57a",
+    "DOGE": "73e90db26bd7115018f25c7c041314fbd8ad1ee7c87aea79a7e1eced498434f2"
+  },
+  "frozen_model_sha256": "6bb3c3c87a8f9f47b17ff6544c628ec4dc408dddf952c023ebab1a408d6abec8",
+  "holdout_start_utc": "2025-07-04T23:00:00+00:00",
+  "holdout_end_utc": "2025-12-31T22:00:00+00:00",
+  "train_observations": 18250,
+  "validation_observations": 1499,
+  "reserved_observations": 4320,
+  "fees": {
+    "fee_bps": 10.0,
+    "slippage_bps": 5.0,
+    "spread_bps": 2.0
+  },
+  "primary_candidate": "mlp_dynamic_budget",
+  "volatility_lookback": 168,
+  "annualised_volatility_target": 0.2,
+  "maximum_target_exposure": 0.5,
+  "threshold": 0.005,
+  "rebalance_every": 168
+}

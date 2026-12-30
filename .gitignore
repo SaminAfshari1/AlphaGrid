@@ -1,0 +1,46 @@
+# Local environments and build products
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+# Market data, generated reports and model artefacts
+/data/*
+!/data/.gitkeep
+!/data/ohlcv/
+/data/ohlcv/*
+!/data/ohlcv/.gitkeep
+/reports/*
+!/reports/.gitkeep
+/checkpoints/
+*.npz
+*.npy
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.parquet
+*.zip
+*.tar.gz
+# Local credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.gitconfig
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
